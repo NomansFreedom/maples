@@ -166,7 +166,7 @@ body {
 
 @font-face {
     font-family: 'MaplesFont';
-    src: url('/fonts/Maples.ttf') format('truetype');
+    src: url('fonts/Maples.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
