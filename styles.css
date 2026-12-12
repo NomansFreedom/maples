@@ -1,3 +1,4 @@
+```css
 /* custom transitions & dark mode overrides */
 body {
   transition: background 0.2s ease, color 0.2s ease;
@@ -9,7 +10,7 @@ body {
 
 .card-hover:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
 }
 
 .chart-container {
@@ -18,141 +19,165 @@ body {
   width: 100%;
 }
 
-/* dark mode helper (applied via JS) */
+/* =====================================
+   GITHUB DARK THEME
+   ===================================== */
+
 .dark body {
   background: #0D1117;
-  color: #e5e7eb;
+  color: #E6EDF3;
 }
 
+/* Backgrounds */
 .dark .bg-white {
-  background: #0D1117;
+  background: #161B22;
 }
 
 .dark .bg-gray-50 {
-  background: #010409;
-}
-
-.dark .border-gray-100 {
-  border-color: #010409;
-}
-
-.dark .text-gray-700 {
-  color: #d1d5db;
-}
-
-.dark .text-gray-400 {
-  color: #9ca3af;
-}
-
-.dark .text-gray-800 {
-  color: #f3f4f6;
-}
-
-.dark .text-gray-500 {
-  color: #9ca3af;
-}
-
-.dark .bg-indigo-50 {
-  background: #312e81;
-}
-
-.dark .bg-indigo-100 {
-  background: #4338ca;
-}
-
-.dark .text-indigo-600 {
-  color: #818cf8;
-}
-
-.dark .text-indigo-700 {
-  color: #a5b4fc;
-}
-
-.dark .bg-green-50 {
-  background: #065f46;
-}
-
-.dark .text-green-600 {
-  color: #34d399;
-}
-
-.dark .bg-amber-50 {
-  background: #78350f;
-}
-
-.dark .text-amber-600 {
-  color: #fbbf24;
-}
-
-.dark .bg-rose-50 {
-  background: #881337;
-}
-
-.dark .text-rose-600 {
-  color: #fb7185;
-}
-
-.dark .bg-emerald-50 {
-  background: #065f46;
-}
-
-.dark .text-emerald-600 {
-  color: #34d399;
+  background: #0D1117;
 }
 
 .dark .bg-gray-100 {
-  background: #374151;
+  background: #21262D;
 }
 
 .dark .bg-gray-200 {
-  background: #4b5563;
+  background: #30363D;
+}
+
+/* Borders */
+.dark .border-gray-100 {
+  border-color: #21262D;
 }
 
 .dark .border-gray-200 {
-  border-color: #374151;
+  border-color: #30363D;
 }
 
 .dark .border-gray-100\/80 {
-  border-color: rgba(55, 65, 81, 0.8);
+  border-color: rgba(48, 54, 61, 0.8);
 }
 
+/* Text */
+.dark .text-gray-400 {
+  color: #8B949E;
+}
+
+.dark .text-gray-500 {
+  color: #8B949E;
+}
+
+.dark .text-gray-700 {
+  color: #C9D1D9;
+}
+
+.dark .text-gray-800 {
+  color: #E6EDF3;
+}
+
+/* =====================================
+   ACCENT COLORS
+   ===================================== */
+
+/* Indigo / Purple */
+.dark .bg-indigo-50 {
+  background: #1C2333;
+}
+
+.dark .bg-indigo-100 {
+  background: #26334D;
+}
+
+.dark .text-indigo-600 {
+  color: #A5B4FC;
+}
+
+.dark .text-indigo-700 {
+  color: #C4B5FD;
+}
+
+/* Green */
+.dark .bg-green-50 {
+  background: #0D2818;
+}
+
+.dark .bg-green-100 {
+  background: #143D25;
+}
+
+.dark .text-green-600 {
+  color: #3FB950;
+}
+
+.dark .text-green-700 {
+  color: #56D364;
+}
+
+/* Emerald */
+.dark .bg-emerald-50 {
+  background: #0D2818;
+}
+
+.dark .text-emerald-600 {
+  color: #3FB950;
+}
+
+/* Amber */
+.dark .bg-amber-50 {
+  background: #2D2100;
+}
+
+.dark .text-amber-600 {
+  color: #D29922;
+}
+
+/* Yellow */
+.dark .bg-yellow-100 {
+  background: #2D2100;
+}
+
+.dark .text-yellow-700 {
+  color: #E3B341;
+}
+
+/* Rose / Red */
+.dark .bg-rose-50 {
+  background: #2D1117;
+}
+
+.dark .text-rose-600 {
+  color: #F85149;
+}
+
+/* Blue */
+.dark .bg-blue-100 {
+  background: #111D2F;
+}
+
+.dark .text-blue-700 {
+  color: #58A6FF;
+}
+
+/* =====================================
+   HOVER & TRANSPARENCY
+   ===================================== */
+
 .dark .hover\:bg-gray-50:hover {
-  background: #374151;
+  background: #21262D;
 }
 
 .dark .bg-white\/70 {
-  background: rgba(31, 41, 55, 0.8);
+  background: rgba(22, 27, 34, 0.85);
 }
 
 .dark .backdrop-blur-sm {
   backdrop-filter: blur(4px);
 }
 
-.dark .text-green-700 {
-  color: #6ee7b7;
-}
+/* =====================================
+   DROPDOWN ANIMATION
+   ===================================== */
 
-.dark .bg-green-100 {
-  background: #065f46;
-}
-
-.dark .text-yellow-700 {
-  color: #fcd34d;
-}
-
-.dark .bg-yellow-100 {
-  background: #78350f;
-}
-
-.dark .text-blue-700 {
-  color: #93c5fd;
-}
-
-.dark .bg-blue-100 {
-  background: #0D1117;
-}
-
-/* dropdown animation */
 .dropdown-enter {
   opacity: 0;
   transform: scale(0.95) translateY(-5px);
@@ -164,9 +189,14 @@ body {
   transition: all 0.1s ease;
 }
 
+/* =====================================
+   CUSTOM FONT
+   ===================================== */
+
 @font-face {
-    font-family: 'MaplesFont';
-    src: url('fonts/Maples.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
+  font-family: 'MaplesFont';
+  src: url('fonts/Maples.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
 }
+```
